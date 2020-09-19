@@ -5,4 +5,4 @@ First line can be either **[Buy]** or **[Sell]** depending on whether you want p
 
 2nd and 3rd lines can be anything you want, though it's preferable you show a description of the item.
 
-4th line is the price, for example "10" for 10 gold ingots (without quotations of course)
+4th line is the price, for example `10` for **10 gold ingots**
