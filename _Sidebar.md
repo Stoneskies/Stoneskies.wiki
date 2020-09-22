@@ -1,4 +1,5 @@
 ### Stoneskies Earth
+* [Starting Out](https://github.com/Stoneskies/Stoneskies/wiki/Starting-Out)
 * [Traffic War](https://github.com/Stoneskies/Stoneskies/wiki/Traffic-War)
 ### Stoneskies Towny
 * [Towny](https://github.com/Stoneskies/Stoneskies/wiki/Towns-and-Nations-(Towny))
