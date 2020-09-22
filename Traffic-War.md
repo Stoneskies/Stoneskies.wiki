@@ -5,11 +5,12 @@ Developer: TrafficConeGod
 - Upon making a town you will also be given a nation, war is between nations and so you always have to have one.
 - All forms of teleportation are disabled during a war
 - /n leave declares a war of independence instead of leaving peacefully.
+- Nations have infamy, a measure of their aggressiveness. Justifying and adding wargoals adds infamy and it makes justifying longer and if it's high enough gives everyone dismantle casus bellis on you.
 
 ### Declaring a war
 ***
 
-To declare a war you first have to have a justified reason for war, a casus belli. In Stoneskies you can justify casus bellis and they can take up to 2 days to be justified, after justifying you can use it to declare war. They will also expire after 3 days. You can justify a casus belli to demand a town, free a town, or humiliate them (does nothing). 
+To declare a war you first have to have a justified reason for war, a casus belli. In Stoneskies you can justify casus bellis and they can take up to 2 days to be justified, after justifying you can use it to declare war. They will also expire after 3 days. You can justify a casus belli to demand a town, free a town, conquer a city-state, or humiliate a nation(does nothing). 
 
 `Commands:
 /n justify <nation> <casus belli>`
@@ -31,3 +32,18 @@ Killing members of nation gives you an amount of warscore depending on how many 
 Killing the king of a nation automatically gives you 10% warscore, doesn't matter how many people there are in your nation. You can keep killing the king for a maximum of 30% warscore, before he himself is counted as out of the war.
 
 After a period of 3 days, the war scores are calculated and the one with more warscore wins the conflict.
+`Commands:`
+
+`/n war <nation>`
+
+### Making Peace
+***
+If you want to make peace before the time limit, you can surrender, demand, or agree to a peace. You can add wargoals using `/n addgoal` and you can add any casus belli as a wargoal, though they add large amounts of infamy to your nation, there's also a limit on how many you can add. These are enforced before the end of the war though you could always negotiate and have them surrender to different terms. **EXPERIMENTAL!** `/n peace` allows you to white peace with the enemy, ending the war. You can also surrender to a nation's terms before the time limit using `/n surrender`, thus enforcing their demands.
+
+`Commands:`
+
+`/n addgoal <nation> <casus belli>`
+
+`/n surrender <nation>`
+
+`/n peace <nation>`
