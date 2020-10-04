@@ -21,11 +21,15 @@ After having justified your cause, you can do `/n declare <nation> <casus belli>
 
 `Commands: /n declare <nation> <casus belli>`
 
+After declaring a war/having a war being declared on you, you can call your allies with `/n call <ally>`, they can refuse or accept the call to arms, if they do, their towns and players are counted in the war and can be occupied and killed inside towns.
+
+`Commands: /n call <ally>`
+
 ### Winning a war
 ***
 Wars are based around warscore, you can earn warscore through 3 ways. Occupying towns, killing members, and killing the king. After 3 days wars, time out and the person with more warscore is the victor.
 
-You can occupy towns by standing in their homeblock for a given period of time (currently: 3 hours, reduces by 30 minutes per player) Occupation gives you a warscore based on how much of the nation's towns (as a percent) were occupied, halfed. If you occupy the entire nation you receive 60% warscore. Occupying the Capital of a nation also automatically grants you 30% warscore, ignoring the amount of towns in your nation.
+You can occupy towns by standing in their homeblock for a given period of time, Occupation gives you a warscore based on how much of the nation's towns (as a percent) were occupied, halfed. If you occupy the entire nation you receive 60% warscore. Occupying the Capital of a nation also automatically grants you 30% warscore, ignoring the amount of towns in your nation.
 
 Killing members of nation gives you an amount of warscore depending on how many people are in said nation, in a 1 person nation that would be 17%. You cannot gain more than 50% for killing members. Each Member can be killed three times before they are counted as out of the war.
 
