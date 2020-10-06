@@ -29,3 +29,5 @@ Some items in the server are craftable, such as Saddles, Horse Armor, and Nameta
 
 [Check out their recipes here!](https://imgur.com/a/oTquN56)
 
+Dropping Concrete Powder into a Cauldron of water turns it into Concrete ;)
+
