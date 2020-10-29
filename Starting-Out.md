@@ -2,7 +2,7 @@
 After first joining, you can view your location on [the dynmap](http://stonkies.tk). You can ask around to see if there are any open towns for you to join or create your own using your starter gold.
 
 ## Starter Gold
-Upon joining, you can do `/vote` to vote so you can receive a stack of gold to create your first town with. Be aware though, there is upkeep for 1 player towns, to prevent people joining and making towns in popular locations then leaving, remember to deposit gold into your first town using `/t deposit <number>`
+Upon joining, you can do `/startergold` so you can receive a stack of gold to create your first town with. Be aware though, there is upkeep for 1 player towns, to prevent people joining and making towns in popular locations then leaving, remember to deposit gold into your first town using `/t deposit <number>`
 
 **(YOU WILL NOT RECIEVE A STACK OF GOLD IF YOU HAVE JOINED MORE THAN 24 HOURS AGO)**
 
